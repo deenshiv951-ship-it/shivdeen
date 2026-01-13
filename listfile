@@ -1,0 +1,9 @@
+NAME            MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda               8:0    0    5G  0 disk 
+└─vg_ipst-lvol0 253:0    0    1G  0 lvm  
+sdb               8:16   0   15G  0 disk 
+sr0              11:0    1 10.7G  0 rom  /run/media/shiv/RHEL-8-6-0-BaseOS-x86_64
+nvme0n1         259:0    0   20G  0 disk 
+├─nvme0n1p1     259:1    0  300M  0 part /boot
+├─nvme0n1p2     259:2    0    2G  0 part [SWAP]
+└─nvme0n1p3     259:3    0 17.7G  0 part /
